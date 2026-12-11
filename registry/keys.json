@@ -1,6 +1,6 @@
 {
   "$comment": "Key directories fetched from each signer's /.well-known/http-message-signatures-directory and frozen into the release. Only Ed25519 OKP keys are used. A key whose published expiry only rolls forward (the directory answers every fetch with exp = fetch time + rolling_expiry_s) is bundled without exp: that expiry is a refresh hint, and bundling it would end verification a few days after each release. The scheduled key-watching job refreshes this file.",
-  "fetched_at": "2026-11-11T14:13:58Z",
+  "fetched_at": "2026-12-11T23:21:17Z",
   "directories": {
     "chatgpt.com": [
       {
@@ -10,6 +10,30 @@
         "kid": "ArwjqcCqtA5oxEWkzXGC-To_0A9whHmajCHtfe8I9aY",
         "nbf": 1735689600,
         "rolling_expiry_s": 604801
+      },
+      {
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "x": "4J9rFMsVJbgxLfXMlbSyK4mTJzzDEWvKNMaDgqPtorY",
+        "kid": "TRwwYZwuvRYzeAbbxhGQSM9tMt0vC2eWV29wqfO1em8",
+        "nbf": 1796861721,
+        "exp": 1797639321
+      },
+      {
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "x": "Uuj26dadFLtMGuWAw9pTaxFjZfGaMSIeLQ7JQOq4LnI",
+        "kid": "7PK3GbhMzymUDfIayG8pncJOHEMVUT53chgMAxepui4",
+        "nbf": 1796602061,
+        "exp": 1797379661
+      },
+      {
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "x": "BKXcoIBE1pu6JO9D_wPr-xSGDqkhjBBG9aAeUISPd3A",
+        "kid": "HbDhT6nNDWs4s37RUtI1ZWPRBvqruQvrBB1qP0Ladqg",
+        "nbf": 1796342592,
+        "exp": 1797120192
       }
     ],
     "cursorusercontent.com": [
